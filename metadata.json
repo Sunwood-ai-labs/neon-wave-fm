@@ -1,0 +1,6 @@
+{
+  "name": "NEON WAVE FM — AI 1分間ラジオスタジオ",
+  "description": "2つのGemini Live音声セッションをリアルタイム接続し、AIホスト同士が60秒間ノンストップで音声掛け合いを行う1分間ポッドキャスト制作スタジオ。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
